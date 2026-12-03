@@ -1,0 +1,64 @@
+VetCuida: integracion de las 27 entidades (3 de diciembre de 2026)
+
+Esta revision conserva las tablas, columnas e identificadores de H2. No ejecuta
+conversiones de datos ni elimina tablas o clases de dominio.
+
+Las escrituras de catorce modulos se delegan en interfaces de repositorios por area.
+Sus metodos de alta reciben entidades y las implementaciones JDBC obtienen sus
+atributos para guardar los registros. Los objetos creados participan en operaciones
+reales: no se usan referencias ficticias para alterar el conteo de clases.
+Los servicios conservan validaciones, permisos, publicacion de eventos y limites
+transaccionales. Los repositorios comparten el mismo DatosRepository subyacente,
+por lo que usan la conexion transaccional por hilo existente.
+
+Entidades y uso:
+Propietario, Mascota, ChipIdentificacion: repositorios tipados de pacientes.
+ClinicaVeterinaria: configuracion local y documentos.
+Cita: alta de turnos en AgendaRepository.
+ConsultaVeterinaria: consultas directas y atencion transaccional de una cita.
+SignoVital: alta de valores clinicos.
+Tratamiento: alta de tratamiento por consulta.
+CorreccionClinica: alta de notas aclaratorias conservando el original.
+Medicamento: alta del catalogo de medicamentos.
+Receta y DetalleReceta: emision atomica de cabecera y lineas.
+Vacuna y RegistroVacunacion: catalogo y aplicaciones.
+Desparasitacion: registro de productos y fechas preventivas.
+PlanMembresia, Membresia, HistorialMembresia: planes, vigencia y renovaciones.
+Presupuesto y DetallePresupuesto: guardado atomico del documento y sus lineas.
+ServicioVeterinario: lectura tipada de un servicio activo al guardar su detalle.
+SolicitudEspera: ingreso de un paciente a la espera.
+Usuario y Veterinario: creacion de cuenta y perfil profesional.
+Especialidad: alta de especialidades profesionales.
+Diagnostico: nuevo modulo Diagnosticos, permite registrar una descripcion adicional
+con codigo opcional por consulta. No sobrescribe el diagnostico original.
+Recordatorio: nuevo modulo Seguimientos, permite programar una gestion manual por
+mascota y marcarla atendida. No envia correo, SMS ni mensajes automaticos.
+
+Los dos modulos nuevos son accesibles a administrador y veterinario. Sus permisos
+tambien se verifican en SeguimientoPacienteService, no solo en el menu.
+
+Para probar desde la interfaz:
+1. En Atencion clinica, abrir Diagnosticos y registrar uno asociado a una consulta.
+2. En Prevencion, abrir Seguimientos, registrar uno para una mascota y marcarlo
+   atendido. Se conserva el registro en la tabla con su estado.
+
+SOLID y limites de la revision:
+- La vista captura datos; los servicios coordinan; los repositorios ejecutan SQL.
+- Spring inyecta interfaces de repositorios en los servicios. Se conservan
+  constructores de compatibilidad para las pruebas historicas.
+- Los permisos clinicos y de recepcion se centralizan en Sesion.
+- validation.Validaciones concentra comprobaciones sintacticas compartidas.
+- Se mantienen los nueve patrones y la configuracion Singleton de tarifas/turnos.
+- Las proyecciones de tablas y algunas consultas internas conservan Map y parametros
+  variables. Esto no se presenta como eliminacion completa de todo tipado debil.
+- La ventana principal aun admite mas separacion por paneles. No se declara que
+  todos los hallazgos de mantenibilidad anteriores hayan desaparecido.
+- No se han ejecutado SonarQube, SonarCloud, PMD ni Checkstyle en esta revision.
+
+El inventario anterior de 42 funciones y 20 modulos del Word queda pendiente de
+actualizacion: se han incorporado dos destinos de navegacion adicionales.
+Tambien deben actualizarse UML y evidencias antes de la entrega academica final.
+REVISION_INTERFAZ_Y_PLAN.txt se conserva como antecedente, no como auditoria actual.
+
+Verificacion de cierre: Maven clean package, 95 pruebas aprobadas sin fallos, errores
+ni omisiones. El JAR se verifica con base en memoria, sin abrir la base del usuario.

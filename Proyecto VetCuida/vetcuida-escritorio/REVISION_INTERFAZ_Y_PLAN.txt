@@ -1,0 +1,104 @@
+VetCuida - Revision de interfaz y propuesta de mejora estructural
+Fecha: 3 de diciembre de 2026
+
+CAMBIOS IMPLEMENTADOS EN ESTA REVISION
+
+Presupuestos se separo en PanelPresupuestos. La ventana conserva su encabezado;
+el resultado tiene un area central desplazable y las acciones permanecen abajo.
+Se evita reutilizar la posicion NORTH del encabezado para el formulario completo.
+La seleccion de mascota y adicionales se captura antes del trabajo en segundo plano.
+Cambiar la seleccion invalida el texto anterior para evitar mostrar un total obsoleto.
+Se conservan las reglas, el descuento y las transacciones de PresupuestosService.
+El alcance actual del cotizador sigue siendo consulta general, analisis y curacion.
+
+Documentos utiliza contenido desplazable y no reemplaza el encabezado del modulo.
+Las acciones de listados se distribuyen en filas bajo el titulo. Los formularios
+generales tienen scroll y ajustan sus dimensiones al espacio de pantalla disponible.
+Las herramientas administrativas se colocan en un contenedor desplazable.
+Esta revision combina inspeccion de las vistas existentes y pruebas de geometria;
+no equivale a una validacion manual exhaustiva de cada dialogo nativo.
+
+ConfiguracionVetCuida ahora carga vetcuida.properties una vez por ejecucion.
+La instancia inmutable proporciona las tres tarifas y la duracion del turno.
+Decoradores, presupuesto guardado, cotizador y datos iniciales comparten sus tarifas.
+Agenda consulta la duracion para calcular los intervalos de posible solapamiento.
+Los valores actuales no cambiaron. No hay recarga en caliente: recompilar y reiniciar
+tras editar el recurso. Los importes de presupuestos historicos se conservan.
+El catalogo de servicios existente no se reescribe al iniciar; sus filas previas
+se conservan. El importe cotizado y guardado procede de la politica compartida.
+
+VERIFICACION
+
+Maven package: 93 pruebas, 0 fallos, 0 errores y 0 omitidas.
+Las tres pruebas nuevas cubren controles accesibles a 480x360, 640x440 y 1100x620,
+seleccion de paciente/adicionales, bloqueo de guardado y desplazamiento vertical.
+Se mantuvieron las pruebas previas de servicios, contratos, arquitectura e integracion.
+No se han ejecutado SonarQube, SonarCloud, PMD ni Checkstyle en esta revision.
+No se declaran severidades de esas herramientas ni se editan para ocultar hallazgos.
+
+AUDITORIA DE MODELOS
+
+Existen 27 clases de entidades y 2 enums. Excluyendo textos, comentarios y el propio
+paquete model, una busqueda de nombres de tipos encuentra 23 clases sin referencias:
+Cita, ConsultaVeterinaria, CorreccionClinica, Desparasitacion, DetallePresupuesto,
+DetalleReceta, Diagnostico, Especialidad, HistorialMembresia, Medicamento, Membresia,
+PlanMembresia, Presupuesto, Receta, Recordatorio, RegistroVacunacion,
+ServicioVeterinario, SignoVital, SolicitudEspera, Tratamiento, Usuario, Vacuna,
+Veterinario.
+
+Es una auditoria de referencias de fuente, no el resultado de un analizador semantico.
+Los cuatro modelos con referencias de tipo son Propietario, Mascota,
+ChipIdentificacion y ClinicaVeterinaria. Los flujos de otros modulos existen, pero
+utilizan SQL y mapas, no objetos de estas entidades. El conteo de 14 de la revision
+anterior omitio casos donde el nombre aparecia solo como texto de una pantalla.
+
+No se eliminan clases ni tablas en esta entrega: hacerlo a ciegas dejaria menos
+entidades que el minimo academico y podria perder coherencia con datos existentes.
+La consigna solicita 5 entidades por integrante: para 5 integrantes, el minimo es 25.
+Las clases tecnicas, interfaces, paneles y pruebas no sustituyen esas 25 entidades.
+
+PROPUESTA DE REFACTOR ESTRUCTURAL (PENDIENTE)
+
+1. validation.Validaciones: reglas reutilizables de texto, longitud, formato y numeros.
+   security.Autorizacion: politicas de rol. La existencia de registros se verifica
+   en repositorios tipados; las reglas de citas, vigencia y descuentos siguen en
+   sus servicios o dominio. Evitar convertir util en un contenedor de todo.
+
+2. Repositorios por area: AgendaRepository, ConsultasRepository, RecetasRepository,
+   PrevencionRepository, MembresiasRepository y PresupuestosRepository, entre otros.
+   Sus metodos reciben/devuelven tipos de dominio o DTO y contienen el SQL.
+   Crear repositorios utiles por responsabilidad, no uno vacio por cada tabla.
+
+3. Integrar entidades en esos contratos y en sus casos de uso. Ejemplo: emitir una
+   Receta con DetalleReceta, guardar Presupuesto con DetallePresupuesto, devolver
+   Cita en agenda y usar PlanMembresia/Membresia al calcular beneficios. Incorporar
+   comportamiento de dominio donde haya invariantes reales, sin trasladar JDBC al modelo.
+
+4. Diagnostico y Recordatorio requieren una decision funcional: Diagnostico puede
+   representar diagnosticos estructurados de una consulta; Recordatorio puede
+   registrar gestiones de seguimiento y su estado atendido. Si esas operaciones no
+   aportan al alcance, retirar esas dos entidades (quedarian 25) y revisar las tablas
+   heredadas mediante migracion conservadora. No eliminar informacion existente.
+
+5. Continuar extrayendo PanelAgenda, PanelDocumentos, formularios y coordinacion
+   asincrona de VentanaPrincipal. La extraccion del cotizador es solo el primer paso.
+   Mantener controles de sesion y resultados asincronos obsoletos al navegar o salir.
+
+6. AccionCita como enum en Command y AgendaService; conservar EstadoCita y State.
+   Cambiar nombres solo si mejoran claridad. PanelFactory no es incorrecto por crear
+   vistas, pero puede llamarse CompositorPaneles para distinguirlo de Factory Method.
+
+7. Excepciones tecnicas con log y causa conservada; mensajes de negocio comprensibles;
+   no diagnosticar todo SQLException como duplicado. Quitar imports y ayudas sin uso.
+   Evaluar concurrencia con pruebas antes de retirar synchronized.
+
+8. Cuentas de demostracion: separar su activacion de una instalacion normal y
+   exigir cambio de clave inicial, sin perder el acceso a bases ya existentes.
+
+9. Ejecutar SonarQube/SonarCloud y PMD/Checkstyle sobre una misma revision. Registrar
+   versiones, reglas y resultados; corregir hallazgos y justificar los falsos positivos.
+   Actualizar despues el Word y UML con el codigo y las metricas efectivamente obtenidas.
+
+Aplicar patrones no garantiza por si solo ausencia de defectos o antipatrones.
+Las severidades del Word son apreciaciones manuales, no resultados de herramientas.
+La meta es corregir causas y verificar el resultado; no prometer solo alertas bajas.

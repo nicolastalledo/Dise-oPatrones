@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="9.3">
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\config\Conexion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\config\Inicializador.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\config\Migraciones.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\config\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\dto\Cotizacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\dto\LineaReceta.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\dto\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\exception\ErroresPersistencia.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\exception\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\exception\ReglaNegocioException.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\AccionCita.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\ChipIdentificacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Cita.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\ClinicaVeterinaria.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\ConsultaVeterinaria.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\CorreccionClinica.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Desparasitacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\DetallePresupuesto.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\DetalleReceta.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Diagnostico.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Especialidad.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\EstadoCita.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\HistorialMembresia.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Mascota.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Medicamento.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Membresia.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\PlanMembresia.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Presupuesto.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Propietario.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Receta.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Recordatorio.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\RegistroVacunacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Rol.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\ServicioVeterinario.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\SignoVital.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\SolicitudEspera.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Tratamiento.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Usuario.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Vacuna.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\model\Veterinario.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\ConstanciaAtencion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\Documento.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\FichaPaciente.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\Html.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\Representacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\bridge\Texto.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\command\CambiarCita.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\command\Comando.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\command\Invocador.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\command\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\decorator\ConAnalisis.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\decorator\ConCuracion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\decorator\ConsultaBase.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\decorator\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\decorator\Prestacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\decorator\PrestacionAdicional.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\factory\CreadorConstancia.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\factory\CreadorDocumento.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\factory\CreadorFicha.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\factory\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\memento\BorradorConsulta.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\memento\HistorialBorrador.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\memento\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\observer\EventosClinica.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\observer\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\observer\PublicadorEventos.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\proxy\HistorialClinico.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\proxy\HistorialProtegido.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\proxy\HistorialReal.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\proxy\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\singleton\ConfiguracionVetCuida.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\singleton\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\state\EstadoDeCita.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\pattern\state\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\AgendaRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\AutenticacionRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\CatalogoLecturas.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\CatalogosRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\ClinicaRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\ConsultaRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\ConsultasRegistro.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\DatosRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\DesparasitacionRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\EsperaRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\IdentificacionRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\AgendaRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\AutenticacionRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\CatalogoLecturasJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\CatalogosRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\ClinicaRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\ConsultaRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\DatosRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\DesparasitacionRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\EsperaRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\IdentificacionRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\MembresiasRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\NotasClinicasRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\PacientesRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\PresupuestosRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\ProfesionalesRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\RecetasRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\SeguimientoRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\SignosRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\TratamientosRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\UsuariosRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\impl\VacunacionRepositoryJdbc.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\LecturaModulo.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\MembresiasRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\NotasClinicasRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\PacientesRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\PresupuestosRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\ProfesionalesRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\RecetasRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\SeguimientoRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\SignosRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\TratamientosRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\UsuariosRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\repository\VacunacionRepository.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\security\Claves.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\security\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\security\Sesion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\AgendaService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\AutenticacionService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\CatalogosService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\ClinicaConfiguracionService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\ConsultaDatos.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\ConsultaService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\DesparasitacionService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\DocumentosService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\EdadMascota.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\EsperaService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\IdentificacionService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\AgendaServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\CatalogosServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\ClinicaConfiguracionServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\ConsultaDatosImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\ConsultaServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\DesparasitacionServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\DocumentosServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\EsperaServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\IdentificacionServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\MembresiasServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\NotasClinicasServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\PacientesServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\PresupuestosServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\ProfesionalesServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\RecetasServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\RespaldoServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\SeguimientoPacienteServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\SignosServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\TratamientosServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\UsuariosServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\impl\VacunacionServiceImpl.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\MembresiasService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\NotasClinicasService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\PacientesService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\PresupuestosService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\ProfesionalesService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\RecetasService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\RespaldoService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\SeguimientoPacienteService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\SignosService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\TratamientosService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\UsuariosService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\service\VacunacionService.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\CampoFecha.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\ErroresPresentacion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\Formulario.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\MenuLateral.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\TareasVista.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\Ventanas.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\component\VistasAdaptables.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelAdministracion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelAtencion.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelClinico.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelDocumentos.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelFactory.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelOperaciones.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelPacientes.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelPresupuestos.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\PanelSeguimiento.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\ui\VentanaPrincipal.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\validation\package-info.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\validation\Validaciones.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\java\com\vetcuida\VetCuidaApplication.java">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\resources\application.properties">
+</file>
+<file name="C:\Users\David\Documents\ChatGPT\Proyecto Diseño de Patrones\vetcuida-escritorio\src\main\resources\vetcuida.properties">
+</file>
+</checkstyle>

@@ -1,0 +1,71 @@
+{
+  "pruebas": {
+    "tests": 173,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "cobertura": {
+    "INSTRUCTION": {
+      "missed": 7816,
+      "covered": 14238,
+      "porcentaje": 64.56
+    },
+    "BRANCH": {
+      "missed": 426,
+      "covered": 600,
+      "porcentaje": 58.48
+    },
+    "LINE": {
+      "missed": 1604,
+      "covered": 2713,
+      "porcentaje": 62.84
+    },
+    "COMPLEXITY": {
+      "missed": 662,
+      "covered": 1090,
+      "porcentaje": 62.21
+    },
+    "METHOD": {
+      "missed": 378,
+      "covered": 839,
+      "porcentaje": 68.94
+    },
+    "CLASS": {
+      "missed": 15,
+      "covered": 148,
+      "porcentaje": 90.8
+    }
+  },
+  "paquetes": {
+    "com/vetcuida/repository": {
+      "missed": 0,
+      "covered": 21
+    },
+    "com/vetcuida/repository/impl": {
+      "missed": 11,
+      "covered": 409
+    },
+    "com/vetcuida/validation": {
+      "missed": 0,
+      "covered": 19
+    },
+    "com/vetcuida/service": {
+      "missed": 1,
+      "covered": 28
+    },
+    "com/vetcuida/ui/component": {
+      "missed": 110,
+      "covered": 372
+    },
+    "com/vetcuida/service/impl": {
+      "missed": 42,
+      "covered": 751
+    },
+    "com/vetcuida/ui": {
+      "missed": 1344,
+      "covered": 532
+    }
+  },
+  "checkstyle_infracciones": 0
+}
